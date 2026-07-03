@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+work/
+outputs/
+design-qa.md
+*.local
+.env*
+!.env.example
