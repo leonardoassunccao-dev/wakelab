@@ -7,3 +7,5 @@ design-qa.md
 *.local
 .env*
 !.env.example
+
+.vercel
